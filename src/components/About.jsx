@@ -22,26 +22,28 @@ export default function About() {
             A little about me
           </span>
           <p className="text-base sm:text-lg md:text-xl lg:text-2xl font-light whitespace-pre-line break-words">
-            Hi, I'm Pragadeesh, a Software Engineer with 3.5 years of experience
-            delivering frontend-focused enhancements, UI customization, and
-            feature development for enterprise web applications.
+            Hi, I'm Pragadeesh, a React.js Developer with 3.5 years of
+            experience building and enhancing enterprise web applications with a
+            strong focus on modern frontend engineering.
             <br />
             <br />
-            Specialized in modern frontend development through hands-on React
-            projects built with reusable components, Hooks, Context API,
-            routing, API integration, authentication flows, and responsive UI
-            design.
+            Experienced in delivering scalable, maintainable, and user-centric
+            solutions across the full SDLC, collaborating with cross-functional
+            teams, taking ownership of frontend features, and contributing to
+            reliable, high-quality enterprise applications.
             <br />
             <br />
-            Passionate about creating clean, scalable, and user-focused web
-            experiences. Currently seeking Frontend Developer and React
+            Passionate about building clean, maintainable, and high-performance
+            web applications. Currently seeking Frontend Developer and React.js
             Developer opportunities.
           </p>
           <br />
           <p className="subtleAccent tracking-wide text-sm sm:text-base break-words">
-            React • JavaScript • Tailwind CSS • Context API • Redux • React
-            Router • REST APIs • UI Development • Git • Responsive Design •
-            Debugging • Frontend Engineering
+            React.js • JavaScript (ES6+) • TypeScript • Next.js • Redux Toolkit
+            • Context API • React Router • Tailwind CSS • HTML5 • CSS3 • REST
+            APIs • Performance Optimization • Responsive Design • Accessibility
+            (WCAG/ARIA) • Jest • React Testing Library • CI/CD • Git • Agile
+            Scrum
           </p>
         </div>
       </div>

@@ -28,7 +28,7 @@ export default function Hero() {
         </p>
         <div className="w-full flex justify-center sm:justify-start my-8 sm:my-10">
           <a
-            href="/resume/Pragadeesh_R_React_Developer_Resume.pdf"
+            href="/resume/Pragadeesh_R_Frontend_Developer_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="actionBtn w-full sm:w-auto flex items-center justify-center text-gray-300 px-6 py-2.5 hover:font-normal hover:scale-[1.02]"
